@@ -61,7 +61,7 @@ fn plop_chunk(region: &mut fastanvil::Region<fs::File>, x: usize, z: usize) {
     match region.write_chunk(x, z, &bytes) {
         Ok(_) => {
             if fixed_count > 0 {
-                println!("Fixed {} blocks", fixed_count);
+                println!("Fixed {} entries", fixed_count);
             }
         }
         Err(error) => panic!("Error writing chunk: {:?}", error)
